@@ -1,0 +1,72 @@
+Removed Pin From Net: NetName=GND Pin=C3-1
+Removed Pin From Net: NetName=GND Pin=C4-1
+Removed Pin From Net: NetName=GND Pin=MD1-8
+Removed Pin From Net: NetName=GND Pin=MD1-23
+Removed Pin From Net: NetName=GND Pin=R1-1
+Removed Pin From Net: NetName=GND Pin=R2-1
+Removed Pin From Net: NetName=GND Pin=SW1-1
+Removed Pin From Net: NetName=GND Pin=SW1-4
+Removed Pin From Net: NetName=GND Pin=SW2-1
+Removed Pin From Net: NetName=GND Pin=SW2-4
+Removed Member From Class: ClassName=MPU Member=SW1
+Removed Member From Class: ClassName=MPU Member=SW2
+Change Component Comment : Designator=R4 Old Comment=470 New Comment=470O
+Add Component: Footprint Not Found CAPC0805(2012)145_L
+Add Component: Footprint Not Found CAPC0805(2012)145_L
+Add Component: Footprint Not Found CAPC0805(2012)145_L
+Add Component: Footprint Not Found CAPC0805(2012)145_L
+Add Component: Footprint Not Found CAPC0805(2012)145_L
+Add Component: Footprint Not Found EVRL-0603-2_V
+Add Component: Footprint Not Found RESC1608X55X25NL10T15
+Added Component: Designator=U4(SWITCH_43SMTR92LFS)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/PTS645SM43SMTR92LFS/C%2526K/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "C&K"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "PTS645SM43SMTR92LFS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "NON-STANDARD-4 C&amp;K"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/PTS645SM43SMTR92LFS/C%2526K/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U5(SWITCH_43SMTR92LFS)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/PTS645SM43SMTR92LFS/C%2526K/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "C&K"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "PTS645SM43SMTR92LFS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "NON-STANDARD-4 C&amp;K"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/PTS645SM43SMTR92LFS/C%2526K/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin C2-1
+Add Pin To Net: Unknown Pin: Pin C2-2
+Add Pin To Net: Unknown Pin: Pin C5-1
+Add Pin To Net: Unknown Pin: Pin C5-2
+Add Pin To Net: Unknown Pin: Pin C6-1
+Add Pin To Net: Unknown Pin: Pin C6-2
+Add Pin To Net: Unknown Pin: Pin C7-1
+Add Pin To Net: Unknown Pin: Pin C7-2
+Add Pin To Net: Unknown Pin: Pin C8-1
+Add Pin To Net: Unknown Pin: Pin C8-2
+Add Pin To Net: Unknown Pin: Pin DS1-1
+Add Pin To Net: Unknown Pin: Pin DS1-2
+Add Pin To Net: Unknown Pin: Pin R3-1
+Add Pin To Net: Unknown Pin: Pin R3-2
+Added Pin To Net: NetName=GND Pin=U4-1
+Added Pin To Net: NetName=GND Pin=U5-1
+Added Pin To Net: NetName=NetC3_1 Pin=C3-1
+Added Pin To Net: NetName=NetC3_1 Pin=MD1-8
+Added Pin To Net: NetName=NetC3_1 Pin=R1-1
+Added Pin To Net: NetName=NetC3_1 Pin=U4-4
+Added Net: Name=NetC3_1
+Added Pin To Net: NetName=NetC4_1 Pin=C4-1
+Added Pin To Net: NetName=NetC4_1 Pin=MD1-23
+Added Pin To Net: NetName=NetC4_1 Pin=R2-1
+Added Pin To Net: NetName=NetC4_1 Pin=U5-4
+Added Net: Name=NetC4_1
+Added Pin To Net: NetName=NetR4_2 Pin=R4-2
+Added Pin To Net: NetName=NetR4_2 Pin=U1-1
+Added Net: Name=NetR4_2
+Add Class Member: Failed to add class member : Component C2 Capacitor 4.7µF +/-40% 25V 0805
+Add Class Member: Failed to add class member : Component C5 Capacitor 4.7µF +/-40% 25V 0805
+Add Class Member: Failed to add class member : Component C6 Capacitor 4.7µF +/-40% 25V 0805
+Add Class Member: Failed to add class member : Component C7 Capacitor 4.7µF +/-40% 25V 0805
+Add Class Member: Failed to add class member : Component C8 Capacitor 4.7µF +/-40% 25V 0805
+Add Class Member: Failed to add class member : Component DS1 19-217/BHC-ZL1M2RY/3T
+Add Class Member: Failed to add class member : Component R3 2k
+Added Member To Class: ClassName=MPU Member=Component U4 PTS645SM43SMTR92LFS
+Added Member To Class: ClassName=MPU Member=Component U5 PTS645SM43SMTR92LFS
