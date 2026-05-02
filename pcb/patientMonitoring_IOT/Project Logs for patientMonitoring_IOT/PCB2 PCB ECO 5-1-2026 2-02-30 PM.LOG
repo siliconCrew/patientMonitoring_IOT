@@ -1,0 +1,38 @@
+Change Component Footprint: Designator=C1 Old Footprint=FP-C0603C-CF-IPC_B New Footprint=FP-C0603C-CF-IPC_B
+Change Component Footprint: Designator=C3 Old Footprint=FP-C0603C-CF-IPC_B New Footprint=FP-C0603C-CF-IPC_B
+Change Component Footprint: Designator=C4 Old Footprint=FP-C0603C-CF-IPC_B New Footprint=FP-C0603C-CF-IPC_B
+Change Component Footprint: Designator=R4 Old Footprint=FP-CRGCQ0603-IPC_B New Footprint=FP-CRGCQ0603-IPC_B
+Change Component Footprint: Designator=MD1 Old Footprint=FP-ESP32-C3-MINI-1-H4-MFG New Footprint=FP-ESP32-C3-MINI-1-H4-MFG
+Change Component Footprint: Designator=R1 Old Footprint=FP-RC0603-0_55-IPC_B New Footprint=FP-RC0603-0_55-IPC_B
+Change Component Footprint: Designator=R2 Old Footprint=FP-RC0603-0_55-IPC_B New Footprint=FP-RC0603-0_55-IPC_B
+Change Component Footprint: Designator=U2 Old Footprint=FP-SOT25-MFG New Footprint=FP-SOT25-MFG
+Change Component Footprint: Designator=SW1 Old Footprint=TECO-1825910-6_V New Footprint=TECO-1825910-6_V
+Change Component Footprint: Designator=SW2 Old Footprint=TECO-1825910-6_V New Footprint=TECO-1825910-6_V
+Add Component: Footprint Not Found CAPC0805(2012)145_L
+Add Component: Footprint Not Found CAPC0805(2012)145_L
+Add Component: Footprint Not Found CAPC0805(2012)145_L
+Add Component: Footprint Not Found CAPC0805(2012)145_L
+Add Component: Footprint Not Found CAPC0805(2012)145_L
+Add Component: Footprint Not Found EVRL-0603-2_V
+Add Component: Footprint Not Found RESC1608X55X25NL10T15
+Add Pin To Net: Unknown Pin: Pin C2-1
+Add Pin To Net: Unknown Pin: Pin C2-2
+Add Pin To Net: Unknown Pin: Pin C5-1
+Add Pin To Net: Unknown Pin: Pin C5-2
+Add Pin To Net: Unknown Pin: Pin C6-1
+Add Pin To Net: Unknown Pin: Pin C6-2
+Add Pin To Net: Unknown Pin: Pin C7-1
+Add Pin To Net: Unknown Pin: Pin C7-2
+Add Pin To Net: Unknown Pin: Pin C8-1
+Add Pin To Net: Unknown Pin: Pin C8-2
+Add Pin To Net: Unknown Pin: Pin DS1-1
+Add Pin To Net: Unknown Pin: Pin DS1-2
+Add Pin To Net: Unknown Pin: Pin R3-1
+Add Pin To Net: Unknown Pin: Pin R3-2
+Add Class Member: Failed to add class member : Component C2 Capacitor 4.7µF +/-40% 25V 0805
+Add Class Member: Failed to add class member : Component C5 Capacitor 4.7µF +/-40% 25V 0805
+Add Class Member: Failed to add class member : Component C6 Capacitor 4.7µF +/-40% 25V 0805
+Add Class Member: Failed to add class member : Component C7 Capacitor 4.7µF +/-40% 25V 0805
+Add Class Member: Failed to add class member : Component C8 Capacitor 4.7µF +/-40% 25V 0805
+Add Class Member: Failed to add class member : Component DS1 19-217/BHC-ZL1M2RY/3T
+Add Class Member: Failed to add class member : Component R3 2k

@@ -1,0 +1,5 @@
+Change Component Footprint: Designator=R? Old Footprint=FP-RC0603-0_55-IPC_B New Footprint=FP-RC0603-0_55-IPC_B
+Add Component: Footprint Not Found EVRL-0603-2_V
+Add Pin To Net: Unknown Pin: Pin DS1-1
+Add Pin To Net: Unknown Pin: Pin DS1-2
+Add Class Member: Failed to add class member : Component DS1 19-217/BHC-ZL1M2RY/3T
