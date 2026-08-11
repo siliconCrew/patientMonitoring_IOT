@@ -1,3 +1,2 @@
-Record=TopLevelDocument|FileName=MPU.SchDoc|SheetNumber=2
-Record=NoMainPathDocument|SourceDocument=MPU.SchDoc|FileName=POWER.SchDoc|SheetNumber=3
-Record=NoMainPathDocument|SourceDocument=MPU.SchDoc|FileName=Sheet1.SchDoc|SheetNumber=1
+Record=TopLevelDocument|FileName=MPU_SENSORS.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=MPU_SENSORS.SchDoc|FileName=POWER.SchDoc|SheetNumber=2

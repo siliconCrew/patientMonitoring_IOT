@@ -1,0 +1,6 @@
+Change Net Name : Old Net Name=NetC3_1 New Net Name=EN
+Change Net Name : Old Net Name=NetC4_1 New Net Name=BOOT
+Change Net Name : Old Net Name=NetJ2_4 New Net Name=RX
+Change Net Name : Old Net Name=NetJ2_5 New Net Name=TX 
+Change Net Name : Old Net Name=NetJ3_3 New Net Name=SDA
+Change Net Name : Old Net Name=NetJ3_4 New Net Name=SCL

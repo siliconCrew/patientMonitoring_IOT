@@ -1,0 +1,64 @@
+Added Component: Designator=MD1(FP-ESP32-C3-MINI-1-H4-MFG)
+Add component (AddParameter): Name = "Ambient Temperature Range High"; Value = "85°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Receiving"; Value = "84mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current - Transmitting"; Value = "350mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Data Rate"; Value = "150Mbps"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "2.55mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Interface"; Value = "SPI"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Frequency"; Value = "2.484GHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "85°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Supply Voltage"; Value = "3.6V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-40°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Supply Voltage"; Value = "3V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of GPIO"; Value = "13"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=D_N Pin=J1-A6
+Added Pin To Net: NetName=D_N Pin=J1-B6
+Added Pin To Net: NetName=GND Pin=MD1-1
+Added Pin To Net: NetName=GND Pin=MD1-2
+Added Pin To Net: NetName=NetC1_1 Pin=MD1-3
+Added Pin To Net: NetName=NetMD1_5 Pin=MD1-5
+Added Pin To Net: NetName=NetMD1_6 Pin=MD1-6
+Added Pin To Net: NetName=NetC3_1 Pin=MD1-8
+Added Pin To Net: NetName=GND Pin=MD1-11
+Added Pin To Net: NetName=NetMD1_12 Pin=MD1-12
+Added Pin To Net: NetName=NetMD1_13 Pin=MD1-13
+Added Pin To Net: NetName=GND Pin=MD1-14
+Added Pin To Net: NetName=NetMD1_16 Pin=MD1-16
+Added Pin To Net: NetName=NetMD1_18 Pin=MD1-18
+Added Pin To Net: NetName=NetMD1_19 Pin=MD1-19
+Added Pin To Net: NetName=NetMD1_20 Pin=MD1-20
+Added Pin To Net: NetName=NetMD1_21 Pin=MD1-21
+Added Pin To Net: NetName=NetMD1_22 Pin=MD1-22
+Added Pin To Net: NetName=NetC4_1 Pin=MD1-23
+Added Pin To Net: NetName=USB_D_N Pin=MD1-26
+Added Pin To Net: NetName=USB_D_P Pin=MD1-27
+Added Pin To Net: NetName=NetMD1_30 Pin=MD1-30
+Added Pin To Net: NetName=NetMD1_31 Pin=MD1-31
+Added Pin To Net: NetName=GND Pin=MD1-36
+Added Pin To Net: NetName=GND Pin=MD1-37
+Added Pin To Net: NetName=GND Pin=MD1-38
+Added Pin To Net: NetName=GND Pin=MD1-39
+Added Pin To Net: NetName=GND Pin=MD1-40
+Added Pin To Net: NetName=GND Pin=MD1-41
+Added Pin To Net: NetName=GND Pin=MD1-42
+Added Pin To Net: NetName=GND Pin=MD1-43
+Added Pin To Net: NetName=GND Pin=MD1-44
+Added Pin To Net: NetName=GND Pin=MD1-45
+Added Pin To Net: NetName=GND Pin=MD1-46
+Added Pin To Net: NetName=GND Pin=MD1-47
+Added Pin To Net: NetName=GND Pin=MD1-48
+Added Pin To Net: NetName=GND Pin=MD1-49
+Added Pin To Net: NetName=GND Pin=MD1-49
+Added Pin To Net: NetName=GND Pin=MD1-49
+Added Pin To Net: NetName=GND Pin=MD1-49
+Added Pin To Net: NetName=GND Pin=MD1-49
+Added Pin To Net: NetName=GND Pin=MD1-49
+Added Pin To Net: NetName=GND Pin=MD1-49
+Added Pin To Net: NetName=GND Pin=MD1-49
+Added Pin To Net: NetName=GND Pin=MD1-49
+Added Pin To Net: NetName=GND Pin=MD1-50
+Added Pin To Net: NetName=GND Pin=MD1-51
+Added Pin To Net: NetName=GND Pin=MD1-52
+Added Pin To Net: NetName=GND Pin=MD1-53
+Added Pin To Net: NetName=D_N Pin=U3-1
+Added Member To Class: ClassName=MPU Member=Component MD1 ESP32-C3-MINI-1-H4

@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=D_N Pin=J1-A6
+Removed Pin From Net: NetName=D_N Pin=J1-B6
+Removed Pin From Net: NetName=D_N Pin=U3-1
+Change Component Footprint: Designator=MD1 Old Footprint=FP-ESP32-C3-MINI-1-H4-MFG New Footprint=FP-ESP32-C3-MINI-1-H4-MFG
+Added Pin To Net: NetName=D_P Pin=J1-A6
+Added Pin To Net: NetName=D_P Pin=J1-B6
+Added Pin To Net: NetName=D_P Pin=U3-1
+Added Net: Name=D_P
+Added Differential Pair: Name=D
